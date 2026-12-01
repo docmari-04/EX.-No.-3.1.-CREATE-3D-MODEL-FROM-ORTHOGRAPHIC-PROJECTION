@@ -1,5 +1,5 @@
 # EX. No.3.1. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
-## DATE:
+## DATE:01/12/2026
 
 ## AIM:
 To create a 3D model from given orthographic projection.
@@ -11,36 +11,36 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198551199-8d9b7f6c-6ea7-4d59-8e8c-173f2b5e088f.png)
+1.Along a horizontal reference line for the Front View, draw a 16 mm radius semicircle and a concentric 16mm diameter hole with centre lines. 
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+2.Extend the main rectangular body—marking 36 mm from the hole centre to the shoulder and 32 mm for the extended section—then add hidden lines for internal edges.
 
-![image](https://user-images.githubusercontent.com/113594316/198551220-c7aa6694-4427-48e2-9d91-cd7e9615d651.png)
 
-5.	Use inspect feature to measure the dimensions of sketch.
+3.Project vertical construction lines above the Front View to lay out the 40 mm wide Top View, divided into 11 mm, 18 mm, and 11 mm sections. 
 
-![image](https://user-images.githubusercontent.com/113594316/198551270-45875855-43a7-4471-af35-bd10cd9dd153.png)
+4.Form the upper and lower rectangles around the 18 mm central slot, add the right-side extension, and insert dimensions, dashed hidden lines, and hole centre lines.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+5.Project vertical construction lines above the Front View to lay out the 40 mm Top View across 11 mm, 18 mm, and 11 mm sections.
 
-![image](https://user-images.githubusercontent.com/113594316/198551309-8d7ac6c8-6740-479f-8186-195c89823fda.png)
+6.Draw the upper and lower rectangles around the 18 mm slot, add the right extension, and include dimensions, dashed hidden lines, and centre lines.
 
-7.	Use extrude option to convert 3D model from sketch
+7.Complete the structure and project it in 3 dimensional view.
 
-![image](https://user-images.githubusercontent.com/113594316/198551340-fe1f3b48-df79-44ef-a4ae-ff1cd22503ea.png)
-
-8.	After finishing the model convert to drawing sheet per  ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198551370-54509915-ec69-4862-9c17-156d61a83b11.png)
+<img width="582" height="416" alt="Screenshot 2026-11-30 161815" src="https://github.com/user-attachments/assets/bdb22b10-2dab-4ee9-bbfd-55db4699bd9b" />
+<img width="703" height="537" alt="Screenshot 2026-11-30 161751" src="https://github.com/user-attachments/assets/9e7676b4-8be1-4bde-a538-7c0364529bd7" />
+<img width="870" height="615" alt="Screenshot 2026-11-30 162120" src="https://github.com/user-attachments/assets/253353bc-e6e3-4055-879e-6999e3c6afdc" />
+<img width="652" height="521" alt="Screenshot 2026-11-30 161850" src="https://github.com/user-attachments/assets/4b2f96cd-5b29-401e-91a8-4e66e8c6287e" />
+<img width="1917" height="692" alt="Screenshot 2026-11-27 155033" src="https://github.com/user-attachments/assets/89001c80-81f7-46f1-b0ee-1765ab257704" />
 
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
 
 ## OUTPUT:
+<img width="1013" height="713" alt="Screenshot 2026-11-30 162237" src="https://github.com/user-attachments/assets/5c2f6ef6-4b13-4c49-9899-3056295e7722" />
+<img width="1092" height="651" alt="Screenshot 2026-11-30 161958" src="https://github.com/user-attachments/assets/6e5211ba-6f7e-44c8-bb06-36191ba55059" />
+
+
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
