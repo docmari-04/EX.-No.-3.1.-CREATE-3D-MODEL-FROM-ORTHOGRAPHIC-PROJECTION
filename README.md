@@ -27,9 +27,9 @@ To create a 3D model from given orthographic projection.
 
 <img width="582" height="416" alt="Screenshot 2026-11-30 161815" src="https://github.com/user-attachments/assets/bdb22b10-2dab-4ee9-bbfd-55db4699bd9b" />
 
-<img width="703" height="537" alt="Screenshot 2026-11-30 161751" src="https://github.com/user-attachments/assets/9e7676b4-8be1-4bde-a538-7c0364529bd7" />
-
 <img width="870" height="615" alt="Screenshot 2026-11-30 162120" src="https://github.com/user-attachments/assets/253353bc-e6e3-4055-879e-6999e3c6afdc" />
+
+<img width="703" height="537" alt="Screenshot 2026-11-30 161751" src="https://github.com/user-attachments/assets/9e7676b4-8be1-4bde-a538-7c0364529bd7" />
 
 <img width="652" height="521" alt="Screenshot 2026-11-30 161850" src="https://github.com/user-attachments/assets/4b2f96cd-5b29-401e-91a8-4e66e8c6287e" />
 
